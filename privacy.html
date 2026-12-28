@@ -17,9 +17,9 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="meta">Miseal: Meal Planner · Effective December 23, 2026</p>
+<p class="meta">Miseal: Meal Planner · Effective December 28, 2026</p>
 
-<p>Miseal is designed to keep your meal planning and grocery data on your device. This policy explains what data the app handles, when anything leaves your device, and the choices you have.</p>
+<p>Miseal is designed to keep your meal planning and grocery data on your device. This policy explains what data the app handles, when anything leaves your device, and the choices you have. A short in-app summary is available under <strong>Settings → How Miseal works</strong>.</p>
 
 <h2>1. Data stored on your device</h2>
 <p>Your recipes, weekly meal plans, grocery lists, price logs, and preferences are stored locally in an on-device SQLite database. Miseal does not require an account, does not create a user profile, and does not sync your data to our servers.</p>
@@ -28,23 +28,25 @@
   <li>Meal assignments across your weekly calendar.</li>
   <li>Shopping items, checked states and calibrated prices.</li>
   <li>Grocery price history used to build monthly and yearly spending reports.</li>
-  <li>Preferences such as language, wellness goal and free-tier usage counters.</li>
+  <li>Preferences such as language, display currency, wellness goal, and a random per-install identifier used only for AI rate limiting.</li>
 </ul>
 
 <h2>2. Voice and text entry</h2>
-<p>Voice entry uses Apple's speech recognition framework to transcribe what you say into text. Miseal does not record, upload or store audio. Parsing of grocery items, quantities, units and prices runs locally on your device and requires no network connection. Text entry is processed entirely on your device.</p>
+<p>Voice entry uses Apple's speech recognition framework on your device to transcribe what you say into text. Miseal does not record, upload or store audio. Parsing of grocery items, quantities, units and prices runs locally on your device and requires no network connection. Text entry and shared-text parsing are processed entirely on your device.</p>
 
 <h2>3. Sharing from other apps</h2>
-<p>When you share text, a link or a photo into Miseal from another app (such as Safari, Photos or a social app), the Share Extension places that content into a private App Group container (<code>group.com.seal023.miseal</code>) on your device so the main app can read it. Content stays on your device until you choose to import or discard it.</p>
+<p>When you share text, a link or a photo into Miseal from another app (such as Safari, Photos or a social app), the Share Extension places that content into a private App Group container (<code>group.com.seal023.miseal</code>) on your device so the main app can read it. Content stays on your device until you choose to import or discard it; recipe text from links is parsed locally.</p>
 
-<h2>4. Optional photo recognition</h2>
-<p>Photo recognition of a single grocery item or a recipe image is an optional feature that is only used if you explicitly choose it and a server-side AI endpoint is enabled. When used, the selected image is transmitted over HTTPS to our proxy service and forwarded to Alibaba Cloud Bailian (Singapore region) for recognition. We do not store your images, and recognition results are shown to you for review before anything is saved. If the endpoint is not configured, this feature is unavailable and no image is transmitted.</p>
+<h2>4. Optional photo recognition (third-party AI)</h2>
+<p>Photo recognition of a recipe image, a single ingredient or a receipt is an optional Miseal Pro feature. It is never run automatically: you must explicitly choose it after a one-time in-app notice explaining the data transfer, and you may decline without affecting any other feature.</p>
+<p>When you use it, the selected photo is sent over HTTPS to our server-side proxy (Cloudflare Worker) and forwarded to <strong>Alibaba Cloud Bailian (DashScope International, Singapore region)</strong> for AI recognition. A random per-install identifier (<code>X-Miseal-Device</code>) is included solely to enforce a daily usage cap; it is not linked to your Apple ID or identity. We do not store your photos or recognition requests, do not use them for model training, and do not share them for advertising or analytics.</p>
+<p>Recognition is assisted by a third-party AI model and can be inaccurate. Results are shown to you for review before anything is saved, and you should verify names, quantities, prices and allergen-related information. Subscription billing is handled entirely by Apple; Miseal never receives payment details.</p>
 
 <h2>5. What we do not collect</h2>
 <ul>
   <li>No advertising identifiers, ad SDKs or cross-app tracking.</li>
   <li>No analytics or behavioral telemetry.</li>
-  <li>No sale, rental or sharing of your data with third parties.</li>
+  <li>No sale, rental or sharing of your data with third parties, except the limited AI processing described in Section 4 when you opt in.</li>
   <li>No health or medical records; wellness goals are simple local preference flags.</li>
 </ul>
 
@@ -52,7 +54,7 @@
 <p>Wellness goals and nutrition reminders provide general nutrition information estimated from a built-in reference table. They are not medical advice, diagnosis or treatment. For any health condition, please consult a doctor or registered dietitian.</p>
 
 <h2>7. Your control and data deletion</h2>
-<p>You can edit or delete any recipe, meal assignment, shopping item or price entry inside the app, or remove all local data by deleting the app. Because data is stored locally and not backed up to our servers, deleting the app permanently removes it.</p>
+<p>You can edit or delete any recipe, meal assignment, shopping item or price entry inside the app, or remove all local data — including the random per-install identifier — by deleting the app. Because data is stored locally and not backed up to our servers, deleting the app permanently removes it.</p>
 
 <h2>8. Children's privacy</h2>
 <p>Miseal is not directed to children under 13, and we do not knowingly collect personal information from them.</p>
