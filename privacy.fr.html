@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité — Miseal</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; color: #1c2430; line-height: 1.7; font-size: 15px; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 18px; margin-top: 32px; color: #0b7285; }
+  .meta { color: #64748b; font-size: 13px; margin-bottom: 16px; }
+  .langs { font-size: 12px; color: #64748b; margin-bottom: 26px; padding-bottom: 14px; border-bottom: 1px solid #e2e8f0; }
+  .langs a { color: #0b7285; text-decoration: none; margin: 0 2px; }
+  .langs a:hover { text-decoration: underline; }
+  .langs span { font-weight: 700; color: #1c2430; }
+  .langs i { font-style: normal; color: #cbd5e1; margin: 0 4px; }
+  code { background: #f1f5f9; padding: 2px 5px; border-radius: 4px; font-size: 13px; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+</style>
+</head>
+<body>
+<nav class="langs"><a href="privacy.en.html">English</a><i>·</i><a href="privacy.zh.html">中文</a><i>·</i><a href="privacy.ja.html">日本語</a><i>·</i><span>Français</span><i>·</i><a href="privacy.es.html">Español</a></nav>
+<h1>Politique de confidentialité</h1>
+<p class="meta">Miseal: Meal Planner · Date d'effet : 28 décembre 2026</p>
+
+<p>Miseal est conçu pour conserver vos données de planification des repas et de courses sur votre appareil. Cette politique explique quelles données sont traitées, quand elles quittent votre appareil et quels choix s'offrent à vous. Un résumé est disponible dans l'application sous <strong>Réglages → Guide d'utilisation</strong>.</p>
+
+<h2>1. Données stockées sur votre appareil</h2>
+<p>Vos recettes, plans de repas hebdomadaires, listes de courses, relevés de prix et préférences sont enregistrés localement dans une base SQLite sur l'appareil. Miseal ne demande pas de compte, ne crée pas de profil utilisateur et ne synchronise pas vos données avec nos serveurs.</p>
+<ul>
+  <li>Les recettes que vous créez ou importez, y compris les ingrédients, étapes, minuteurs, étiquettes et notes alimentaires.</li>
+  <li>L'attribution des repas dans votre calendrier hebdomadaire.</li>
+  <li>Les articles de la liste de courses, leur état de validation et les prix calibrés.</li>
+  <li>L'historique des prix utilisé pour établir des rapports de dépenses mensuels et annuels.</li>
+  <li>Les préférences (langue, devise d'affichage, objectif de bien-être) et un identifiant aléatoire par installation, utilisé uniquement pour limiter le débit de l'IA.</li>
+</ul>
+
+<h2>2. Saisie vocale et textuelle</h2>
+<p>La saisie vocale utilise le framework de reconnaissance vocale d'Apple directement sur votre appareil pour transcrire vos paroles. Miseal n'enregistre, ne téléverse et ne conserve aucun audio. L'analyse des articles, quantités, unités et prix s'effectue localement, sans connexion réseau. La saisie de texte et l'analyse du texte partagé sont également traitées entièrement sur votre appareil.</p>
+
+<h2>3. Partage depuis d'autres applications</h2>
+<p>Lorsque vous partagez un texte, un lien ou une photo vers Miseal depuis une autre application (Safari, Photos ou une application sociale), l'extension de partage dépose ce contenu dans un conteneur App Group privé (<code>group.com.seal023.miseal</code>) sur votre appareil afin que l'application principale puisse le lire. Le contenu reste sur l'appareil jusqu'à ce que vous choisissiez de l'importer ou de le supprimer ; le texte des recettes provenant de liens est analysé localement.</p>
+
+<h2>4. Reconnaissance photo facultative (IA tierce)</h2>
+<p>La reconnaissance photo d'une recette, d'un ingrédient isolé ou d'un reçu est une fonction facultative de Miseal Pro. Elle n'est jamais lancée automatiquement : vous devez la choisir explicitement après un avis unique dans l'application expliquant le transfert de données, et vous pouvez la refuser sans affecter aucune autre fonctionnalité.</p>
+<p>Lorsque vous l'utilisez, la photo sélectionnée est envoyée par HTTPS à notre proxy serveur (Cloudflare Worker) puis transmise à <strong>Alibaba Cloud Bailian (DashScope International, région Singapour)</strong> pour reconnaissance par IA. Un identifiant aléatoire par installation (<code>X-Miseal-Device</code>) est joint uniquement pour appliquer une limite d'usage quotidienne ; il n'est lié ni à votre Apple ID ni à votre identité. Nous ne conservons ni vos photos ni les requêtes de reconnaissance, ne les utilisons pas pour l'entraînement de modèles et ne les partageons ni à des fins publicitaires ni analytiques.</p>
+<p>La reconnaissance est assistée par un modèle d'IA tiers et peut être inexacte. Les résultats vous sont présentés pour vérification avant tout enregistrement ; vérifiez les noms, quantités, prix et informations relatives aux allergènes. La facturation de l'abonnement est entièrement assurée par Apple ; Miseal ne reçoit jamais de données de paiement.</p>
+
+<h2>5. Données que nous ne collectons pas</h2>
+<ul>
+  <li>Aucun identifiant publicitaire, aucun SDK publicitaire ni suivi inter-applications.</li>
+  <li>Aucune analyse ni télémétrie comportementale.</li>
+  <li>Aucune vente, location ou communication de vos données à des tiers, hormis le traitement IA limité décrit à la section 4 lorsque vous y consentez.</li>
+  <li>Aucun dossier de santé ou médical ; les objectifs de bien-être sont de simples préférences locales.</li>
+</ul>
+
+<h2>6. Rappels de bien-être</h2>
+<p>Les objectifs de bien-être et les rappels nutritionnels fournissent des informations nutritionnelles générales estimées à partir d'une table de référence intégrée. Ils ne constituent pas un avis médical, un diagnostic ou un traitement. Pour tout problème de santé, consultez un médecin ou un diététicien agréé.</p>
+
+<h2>7. Votre contrôle et la suppression des données</h2>
+<p>Vous pouvez modifier ou supprimer toute recette, attribution de repas, article de liste de courses ou relevé de prix dans l'application, ou effacer toutes les données locales — y compris l'identifiant aléatoire par installation — en supprimant l'application. Les données étant stockées localement et non sauvegardées sur nos serveurs, la suppression de l'application les efface définitivement.</p>
+
+<h2>8. Confidentialité des enfants</h2>
+<p>Miseal ne s'adresse pas aux enfants de moins de 13 ans et nous ne recueillons pas sciemment leurs informations personnelles.</p>
+
+<h2>9. Modifications et contact</h2>
+<p>Nous pouvons mettre à jour cette politique lorsque l'application évolue. La date d'effet en haut de page reflète la version la plus récente. Pour toute question relative à la confidentialité : <strong>seal023@163.com</strong>.</p>
+</body>
+</html>
