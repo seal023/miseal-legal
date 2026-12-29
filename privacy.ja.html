@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー — Miseal</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; color: #1c2430; line-height: 1.7; font-size: 15px; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 18px; margin-top: 32px; color: #0b7285; }
+  .meta { color: #64748b; font-size: 13px; margin-bottom: 16px; }
+  .langs { font-size: 12px; color: #64748b; margin-bottom: 26px; padding-bottom: 14px; border-bottom: 1px solid #e2e8f0; }
+  .langs a { color: #0b7285; text-decoration: none; margin: 0 2px; }
+  .langs a:hover { text-decoration: underline; }
+  .langs span { font-weight: 700; color: #1c2430; }
+  .langs i { font-style: normal; color: #cbd5e1; margin: 0 4px; }
+  code { background: #f1f5f9; padding: 2px 5px; border-radius: 4px; font-size: 13px; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+</style>
+</head>
+<body>
+<nav class="langs"><a href="privacy.en.html">English</a><i>·</i><a href="privacy.zh.html">中文</a><i>·</i><span>日本語</span><i>·</i><a href="privacy.fr.html">Français</a><i>·</i><a href="privacy.es.html">Español</a></nav>
+<h1>プライバシーポリシー</h1>
+<p class="meta">Miseal: Meal Planner · 適用日：2026年12月28日</p>
+
+<p>Miseal は、献立計画や買い物データを端末内に保存する設計です。本ポリシーでは、アプリが扱うデータ、データが端末外に送信される場合、およびお客様の選択肢について説明します。簡潔な概要はアプリ内「設定 → Miseal の使い方」に記載しています。</p>
+
+<h2>1. 端末内に保存されるデータ</h2>
+<p>レシピ、週間献立、買い物リスト、価格記録、設定はすべて端末内の SQLite データベースに保存されます。Miseal はアカウント登録を必要とせず、ユーザープロファイルを作成せず、データを当社サーバーへ同期しません。</p>
+<ul>
+  <li>作成または取り込んだレシピ（材料リスト、手順、タイマー、タグ、食事に関するメモを含む）</li>
+  <li>週間カレンダーでの各食事の割り当て</li>
+  <li>買い物項目、チェック状態、調整済み価格</li>
+  <li>月次・年次の支出レポート作成に使用する買い物価格の履歴</li>
+  <li>言語、表示通貨、健康目標などの設定、および AI の利用制限のみに使用するランダムなインストール識別子</li>
+</ul>
+
+<h2>2. 音声・テキスト入力</h2>
+<p>音声入力は、端末上の Apple 音声認識フレームワークで音声を文字に変換します。Miseal は音声を録音・アップロード・保存しません。買い物項目、数量、単位、価格の解析はすべて端末内で行われ、ネットワーク接続は不要です。テキスト入力および共有テキストの解析も端末内のみで処理されます。</p>
+
+<h2>3. 他のアプリからの共有</h2>
+<p>Safari、写真、SNS アプリなどからテキスト・リンク・写真を Miseal に共有すると、共有拡張機能がその内容を端末内のプライベートな App Group コンテナ（<code>group.com.seal023.miseal</code>）へ保存し、メインアプリが読み取ります。取り込みまたは破棄を選ぶまで、内容は端末内に留まります。リンク内のレシピテキストは端末内で解析されます。</p>
+
+<h2>4. 任意の写真認識（第三者 AI）</h2>
+<p>レシピ画像・単一の食材・レシートの写真認識は、Miseal Pro の任意機能です。自動的に実行されることはなく、データ送信内容を説明するアプリ内の一度だけの案内を確認したうえで、お客様が明示的に選択する必要があります。同意されなくても他の機能には影響しません。</p>
+<p>利用時、選択した写真は HTTPS 経由で当社のサーバー側プロキシ（Cloudflare Worker）へ送られ、<strong>Alibaba Cloud Bailian（DashScope International、シンガポールリージョン）</strong>で AI 認識されます。1 日あたりの利用上限を適用するためだけに、ランダムなインストール識別子（<code>X-Miseal-Device</code>）が含まれます。これは Apple ID やお客様の身元とは紐づきません。写真や認識リクエストは保存せず、モデルの学習にも、広告・分析にも利用しません。</p>
+<p>認識は第三者の AI モデルによる補助であり、誤りが生じる可能性があります。保存前に結果を確認していただき、名称・数量・価格・アレルゲン関連情報をご自身でご確認ください。サブスクリプションの課金はすべて Apple が処理し、Miseal は決済情報を受け取りません。</p>
+
+<h2>5. 収集しないデータ</h2>
+<ul>
+  <li>広告識別子、広告 SDK、アプリ間のトラッキングはありません。</li>
+  <li>分析や行動テレメトリーはありません。</li>
+  <li>第 4 節で任意に同意いただいた限定的な AI 処理を除き、データを第三者へ販売・貸与・共有することはありません。</li>
+  <li>健康・医療記録は収集しません。健康目標は端末内の単なる設定フラグです。</li>
+</ul>
+
+<h2>6. 健康に関するリマインダー</h2>
+<p>健康目標と栄養リマインダーは、内蔵の参照表から推定した一般的な栄養情報であり、医療上の助言・診断・治療ではありません。健康上のご相談は医師または管理栄養士にご連絡ください。</p>
+
+<h2>7. お客様の管理とデータ削除</h2>
+<p>レシピ、献立割り当て、買い物項目、価格記録はアプリ内で編集・削除できます。アプリを削除すれば、ランダムなインストール識別子を含む端末内の全データを消去できます。データは端末内のみに保存され、当社サーバーへバックアップされないため、アプリの削除によって完全に消去されます。</p>
+
+<h2>8. 児童のプライバシー</h2>
+<p>Miseal は 13 歳未満の児童を対象としておらず、児童から個人情報を意図的に収集することはありません。</p>
+
+<h2>9. 変更とお問い合わせ</h2>
+<p>アプリの変更に伴い、本ポリシーを更新する場合があります。最新バージョンは冒頭の適用日で確認できます。プライバシーに関するお問い合わせ：<strong>seal023@163.com</strong>。</p>
+</body>
+</html>
